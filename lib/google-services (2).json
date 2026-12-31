@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "37033207748",
+    "project_id": "party-earn-app",
+    "storage_bucket": "party-earn-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:37033207748:android:8347d59cc15d6021bfa691",
+        "android_client_info": {
+          "package_name": "com.tafasa.partyearn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZcxa6WVAAWbpjehD9L9TdQdG3_5KsXwM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
